@@ -1,0 +1,155 @@
+﻿Analyzing Snacident_App...                                      
+
+   info - The variable name 'Name' isn't a lowerCamelCase identifier - lib\Model\favourite_model.dart:3:10 - non_constant_identifier_names
+   info - The variable name 'Name' isn't a lowerCamelCase identifier - lib\Model\favourite_model.dart:14:23 - non_constant_identifier_names
+   info - The variable name 'Name' isn't a lowerCamelCase identifier - lib\Model\msg_model.dart:3:10 - non_constant_identifier_names
+   info - The variable name 'Date' isn't a lowerCamelCase identifier - lib\Model\msg_model.dart:5:10 - non_constant_identifier_names
+   info - The variable name 'Name' isn't a lowerCamelCase identifier - lib\Model\msg_model.dart:15:23 - non_constant_identifier_names
+   info - The variable name 'Date' isn't a lowerCamelCase identifier - lib\Model\msg_model.dart:17:23 - non_constant_identifier_names
+   info - The file name 'EditProfilePage.dart' isn't a lower_case_with_underscores identifier - lib\View\EditProfilePage.dart:1:1 - file_names
+warning - Unused import: 'package:loginpagefordatingapp/View/loginScreen.dart' - lib\View\EditProfilePage.dart:7:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\EditProfilePage.dart:145:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\EditProfilePage.dart:209:58 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\EditProfilePage.dart:211:77 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\EditProfilePage.dart:291:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\EditProfilePage.dart:306:81 - deprecated_member_use
+   info - The file name 'MemoryFlipGame.dart' isn't a lower_case_with_underscores identifier - lib\View\MemoryFlipGame.dart:1:1 - file_names
+   info - The file name 'ReelsFeedPage.dart' isn't a lower_case_with_underscores identifier - lib\View\ReelsFeedPage.dart:1:1 - file_names
+   info - 'VideoPlayerController.network' is deprecated and shouldn't be used. Use VideoPlayerController.networkUrl instead - lib\View\ReelsFeedPage.dart:56:26 - deprecated_member_use
+   info - 'VideoPlayerController.network' is deprecated and shouldn't be used. Use VideoPlayerController.networkUrl instead - lib\View\ReelsFeedPage.dart:101:19 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\ReelsFeedPage.dart:242:35 - deprecated_member_use
+   info - The file name 'Spin_bottle.dart' isn't a lower_case_with_underscores identifier - lib\View\Spin_bottle.dart:1:1 - file_names
+   info - The file name 'UploadReelPage.dart' isn't a lower_case_with_underscores identifier - lib\View\UploadReelPage.dart:1:1 - file_names
+   info - Don't use 'BuildContext's across async gaps - lib\View\UploadReelPage.dart:109:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\View\UploadReelPage.dart:117:21 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\View\UploadReelPage.dart:120:28 - use_build_context_synchronously
+   info - The file name 'WouldYouRatherGame.dart' isn't a lower_case_with_underscores identifier - lib\View\WouldYouRatherGame.dart:1:1 - file_names
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\WouldYouRatherGame.dart:128:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\about_you_screen.dart:168:55 - deprecated_member_use
+   info - Unnecessary braces in a string interpolation - lib\View\aboutuspage.dart:88:33 - unnecessary_brace_in_string_interps
+   info - Unnecessary braces in a string interpolation - lib\View\aboutuspage.dart:194:59 - unnecessary_brace_in_string_interps
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\ai_chat_screen.dart:168:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\ai_chat_screen.dart:213:76 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\ai_chat_screen.dart:218:74 - deprecated_member_use
+warning - The value of the field '_auth' isn't used - lib\View\ai_icebreaker_bot.dart:7:9 - unused_field
+   info - The parameter name 'count' matches a visible type name - lib\View\ai_icebreaker_bot.dart:36:33 - avoid_types_as_parameter_names
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\chat_selection_screen.dart:86:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\chat_selection_screen.dart:129:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\chat_selection_screen.dart:130:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\chat_selection_screen.dart:161:55 - deprecated_member_use
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\View\date_scheduler_screen.dart:95:19 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\View\date_scheduler_screen.dart:96:19 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\dating_videos_page.dart:150:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\dating_videos_page.dart:214:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\dating_videos_page.dart:317:22 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\View\doodle_game_screen.dart:57:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\enroll_screen.dart:124:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\enroll_screen.dart:216:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\event.dart:117:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\event.dart:154:71 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\event.dart:241:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\event_details.dart:140:52 - deprecated_member_use
+warning - Unused import: 'package:loginpagefordatingapp/View/chatscreen.dart' - lib\View\favourite_screen.dart:4:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\favourite_screen.dart:173:71 - deprecated_member_use
+   info - The variable name 'Interests' isn't a lowerCamelCase identifier - lib\View\filter.dart:16:16 - non_constant_identifier_names
+   info - The variable name 'SelectedInterests' isn't a lowerCamelCase identifier - lib\View\filter.dart:32:16 - non_constant_identifier_names
+   info - Don't use 'BuildContext's across async gaps - lib\View\filter.dart:103:21 - use_build_context_synchronously
+   info - The file name 'flames_Game.dart' isn't a lower_case_with_underscores identifier - lib\View\flames_Game.dart:1:1 - file_names
+   info - Statements in an if should be enclosed in a block - lib\View\flames_Game.dart:100:38 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\View\flames_Game.dart:101:39 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\View\flames_Game.dart:102:38 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\View\flames_Game.dart:103:37 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\View\flames_Game.dart:104:12 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\gaming_screen.dart:170:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\gaming_screen.dart:223:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\get_started_screen.dart:153:51 - deprecated_member_use
+warning - The operand can't be 'null', so the condition is always 'true' - lib\View\group_chat_screen.dart:140:45 - unnecessary_null_comparison
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\group_chat_screen.dart:226:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\group_list_screen.dart:100:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\group_list_screen.dart:116:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\group_list_screen.dart:117:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\group_list_screen.dart:155:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\group_list_screen.dart:156:50 - deprecated_member_use
+warning - Unused import: 'package:loginpagefordatingapp/View/date_scheduler_screen.dart' - lib\View\homepage.dart:6:8 - unused_import
+warning - Unused import: 'package:loginpagefordatingapp/View/dashbord.dart' - lib\View\homepage.dart:11:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\homepage.dart:157:73 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\homepage.dart:158:54 - deprecated_member_use
+warning - The value of the local variable 'screenHeight' isn't used - lib\View\homepage.dart:300:12 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\homepage.dart:388:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\homepage.dart:537:40 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\View\homepage.dart:714:42 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\View\homepage.dart:717:34 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\View\homepage.dart:722:42 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\homepage.dart:764:35 - deprecated_member_use
+warning - The declaration '_buildSection' isn't referenced - lib\View\homepage.dart:775:10 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\homepage.dart:784:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\interest_question.dart:193:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\interest_question.dart:251:52 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\View\joinroomscreen.dart:37:21 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\View\joinroomscreen.dart:47:40 - use_build_context_synchronously
+   info - The file name 'loginScreen.dart' isn't a lower_case_with_underscores identifier - lib\View\loginScreen.dart:1:1 - file_names
+   info - Don't use 'BuildContext's across async gaps - lib\View\loginScreen.dart:38:11 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\View\loginScreen.dart:44:11 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\View\loginScreen.dart:60:11 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\View\loginScreen.dart:68:9 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\loginScreen.dart:270:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\loginScreen.dart:348:29 - deprecated_member_use
+   info - The file name 'loveQuiz.dart' isn't a lower_case_with_underscores identifier - lib\View\loveQuiz.dart:1:1 - file_names
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\loveQuiz.dart:129:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\loveQuiz.dart:156:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\partner_preference_screen.dart:204:55 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\View\profile_page2.dart:54:30 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\View\profile_page2.dart:62:28 - use_build_context_synchronously
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\View\profile_page2.dart:107:21 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\View\profile_page2.dart:109:21 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\View\profile_page2.dart:126:37 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\View\profile_page2.dart:127:44 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\profile_page2.dart:268:79 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\profile_page2.dart:340:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\profile_screen.dart:130:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\profile_screen.dart:178:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\profile_screen.dart:181:54 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\View\profile_setup.dart:193:19 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\profile_setup.dart:278:60 - deprecated_member_use
+   info - The file name 'profiles_View_Screen.dart' isn't a lower_case_with_underscores identifier - lib\View\profiles_View_Screen.dart:1:1 - file_names
+   info - The import of 'dart:ui' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\View\profiles_View_Screen.dart:1:8 - unnecessary_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\profiles_View_Screen.dart:255:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\profiles_View_Screen.dart:257:83 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\View\randomized_chat_intro.dart:60:7 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\randomized_chat_intro.dart:86:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\randomized_chat_screen.dart:155:47 - deprecated_member_use
+   info - The file name 'signupScreen.dart' isn't a lower_case_with_underscores identifier - lib\View\signupScreen.dart:1:1 - file_names
+   info - Don't use 'BuildContext's across async gaps - lib\View\signupScreen.dart:52:13 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\View\signupScreen.dart:59:13 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\View\signupScreen.dart:66:9 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\signupScreen.dart:234:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\signupScreen.dart:296:25 - deprecated_member_use
+   info - The file name 'splashScreen.dart' isn't a lower_case_with_underscores identifier - lib\View\splashScreen.dart:1:1 - file_names
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\View\splashScreen.dart:209:48 - deprecated_member_use
+   info - The constant name 'FAB_RADIUS' isn't a lowerCamelCase identifier - lib\Widgets\bottomsheet.dart:12:14 - constant_identifier_names
+   info - The constant name 'NOTCH_DEPTH' isn't a lowerCamelCase identifier - lib\Widgets\bottomsheet.dart:13:14 - constant_identifier_names
+   info - The constant name 'FAB_COLOR' isn't a lowerCamelCase identifier - lib\Widgets\bottomsheet.dart:14:13 - constant_identifier_names
+   info - The constant name 'EXTRA_BAR_HEIGHT' isn't a lowerCamelCase identifier - lib\Widgets\bottomsheet.dart:15:14 - constant_identifier_names
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\Widgets\bottomsheet.dart:171:60 - deprecated_member_use
+   info - The file name 'customSnackbar.dart' isn't a lower_case_with_underscores identifier - lib\Widgets\customSnackbar.dart:1:1 - file_names
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - lib\main.dart:52:47 - deprecated_member_use
+   info - The imported package 'http' isn't a dependency of the importing package - lib\services\ai_chat_service.dart:2:8 - depend_on_referenced_packages
+   info - Don't invoke 'print' in production code - lib\services\ai_chat_service.dart:82:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_chat_service.dart:86:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\ai_chat_service.dart:135:7 - avoid_print
+   info - The imported package 'http' isn't a dependency of the importing package - lib\services\ai_service.dart:2:8 - depend_on_referenced_packages
+   info - The constant name 'GEMINI_API_KEY' isn't a lowerCamelCase identifier - lib\services\const.dart:1:14 - constant_identifier_names
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:36:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:62:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\storage_service.dart:88:7 - avoid_print
+   info - The constant name 'GEMINI_API_KEY' isn't a lowerCamelCase identifier - lib\utils\api_keys.dart:4:16 - constant_identifier_names
+   info - The constant name 'GOOGLE_PLACES_API_KEY' isn't a lowerCamelCase identifier - lib\utils\api_keys.dart:7:16 - constant_identifier_names
+   info - The constant name 'OPENAI_BASE' isn't a lowerCamelCase identifier - lib\utils\api_keys.dart:10:16 - constant_identifier_names
+
+flutter : 145 issues found. (ran in 15.2s)
+At line:1 char:1
++ flutter analyze 2>&1 | Out-File -FilePath analyze_output.txt -Encodin ...
++ ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (145 issues found. (ran in 15.2s):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

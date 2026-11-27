@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "230161359887",
+    "project_id": "login-5fae0",
+    "storage_bucket": "login-5fae0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:230161359887:android:47bff4b21c4db8b9136f7a",
+        "android_client_info": {
+          "package_name": "com.example.login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvYqGupzhg19SAxxPQw4UhXZ-aLkQ88AQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:230161359887:android:077c456c72c5c51b136f7a",
+        "android_client_info": {
+          "package_name": "com.example.loginpagefordatingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvYqGupzhg19SAxxPQw4UhXZ-aLkQ88AQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
